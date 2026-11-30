@@ -7,9 +7,19 @@ import personal from "./personal.png";
 import tours from "./tours.png";
 import vip from "./vip.png";
 import tsf from "./tsf.png";
+import ezugi from "./ezugi.png";
 import { FaBehance, FaEye } from "react-icons/fa";
 
 const projects = [
+  {
+    name: "Ezugi (Pvt) Ltd.",
+    desc: "Responsive corporate website and HR portal for an offshore services company, featuring careers, online job applications, contact enquiries and an HR dashboard.",
+    type: "UI/UX & Frontend",
+    badge: "Featured",
+    icon: "eye",
+    url: "https://ezugi.one/",
+    img: ezugi,
+  },
   {
     name: "Tropical Shellfish",
     desc: "Full-stack web application for a Sri Lankan seafood export company to digitalise business operations.",

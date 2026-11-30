@@ -15,7 +15,7 @@ const contactItems = [
   {
     icon: FaPhoneAlt,
     label: "Phone",
-    value: "+9474 198 5282",
+    value: "+94 74 198 5282",
     href: "tel:+94741985282",
   },
   {
@@ -56,7 +56,8 @@ const Touch = () => {
         setMessage("");
         setTimeout(() => setStatus(null), 4000);
       })
-      .catch(() => {
+      .catch((err) => {
+        console.error("EmailJS failed:", err.status, err.text);
         setStatus("error");
         setTimeout(() => setStatus(null), 4000);
       });
