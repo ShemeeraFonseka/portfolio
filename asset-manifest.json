@@ -1,9 +1,10 @@
 {
   "files": {
     "main.css": "/portfolio/static/css/main.0829eb46.css",
-    "main.js": "/portfolio/static/js/main.e784e30c.js",
+    "main.js": "/portfolio/static/js/main.aa09697d.js",
     "static/js/453.1407b060.chunk.js": "/portfolio/static/js/453.1407b060.chunk.js",
     "static/media/vip.png": "/portfolio/static/media/vip.0852aaad662320a81388.png",
+    "static/media/ezugi.png": "/portfolio/static/media/ezugi.212978a8d519feb6c5f2.png",
     "static/media/tours.png": "/portfolio/static/media/tours.4752f12bd984aa8814bf.png",
     "static/media/freshcart.png": "/portfolio/static/media/freshcart.faddfc6120e4aaf619ca.png",
     "static/media/personal.png": "/portfolio/static/media/personal.01932784e7ce4389ade0.png",
@@ -14,11 +15,11 @@
     "static/media/todo.png": "/portfolio/static/media/todo.6f60caa2ada1bf70b13f.png",
     "index.html": "/portfolio/index.html",
     "main.0829eb46.css.map": "/portfolio/static/css/main.0829eb46.css.map",
-    "main.e784e30c.js.map": "/portfolio/static/js/main.e784e30c.js.map",
+    "main.aa09697d.js.map": "/portfolio/static/js/main.aa09697d.js.map",
     "453.1407b060.chunk.js.map": "/portfolio/static/js/453.1407b060.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.0829eb46.css",
-    "static/js/main.e784e30c.js"
+    "static/js/main.aa09697d.js"
   ]
 }
